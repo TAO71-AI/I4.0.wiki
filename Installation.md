@@ -1,14 +1,14 @@
-To install I4.0 on your computer, what you have to do is the following:
+To install I4.0 on your computer, do the following steps:
 
-# Clone this repository using Git.
-## Cloning the repository:
+# Clone this repository using Git
+## Cloning the repository
 ```sh
 git clone https://github.com/TAO71-AI/I4.0.git
 ```
 
-## There is no Git command.
+## There is no Git command
 In case you are receiving an error when typing the "git" command, it is most likely that it is not installed on your computer. To install it, you have to follow these steps:
-### Windows:
+### Windows
 To install Git on Windows visit the following website: [Git for Windows](https://git-scm.com/download/win).
 Then select the version that is compatible with your computer (64-bit or 32-bit). If you are not sure which one to select, select the 32-bit one.
 When you download it, open the file and install Git.
