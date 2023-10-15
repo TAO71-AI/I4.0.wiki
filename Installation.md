@@ -48,6 +48,8 @@ sudo pacman -Sy git
 ```
 Once this command is executed, Git should be installed on your system.
 
+***
+
 # Install requirements
 ## Windows
 To install I4.0 python requirements on Windows, run the following command in a Powershell:
