@@ -48,6 +48,61 @@ sudo pacman -Sy git
 ```
 Once this command is executed, Git should be installed on your system.
 
+# Install requirements
+## Windows
+To install I4.0 python requirements on Windows, run the following command in a Powershell:
+```sh
+py -m pip install -r requirements.txt
+```
+Before running the command, make sure you are in the "LibI4/PythonManager/" directory and you have pip installed.
+These are only the mandatory requirements. If you want, you can install the optional requirements by running the following command:
+```sh
+py -m pip install -r requirements_recommended.txt
+```
+
+### Error: no module pip found
+If you are experiencing this error, please install pip, to do this run the following command:
+```sh
+py -m ensurepip
+```
+Make sure you have Python installed.
+
+## Mac OS
+To install the requirements in Mac OS, open a terminal and run the following command:
+```sh
+pip install -r requirements.txt
+```
+If the command "pip" doesn't exists, try:
+```sh
+pip3 install -r requirements.txt
+```
+Before running the command, make sure you are in the "LibI4/PythonManager/" directory and you have pip installed.
+These are only the mandatory requirements. If you want, you can install the optional requirements by running the following command:
+```sh
+pip install -r requirements_recommended.txt
+```
+Or
+```sh
+pip3 install -r requirements_recommended.txt
+```
+
+### Error: pip is not installed
+If none of this commands works, it means that you don't have pip installed in your system.
+
+## Linux
+The process to install the dependencies on Linux is the same as on Mac OS.
+
+### Error: externally-managed-environment
+If you have this error, try installing with the "--break-system-packages" option.
+```sh
+pip install --break-system-packages -r [REQUIREMENTS].txt
+```
+Or
+```sh
+pip3 install --break-system-packages -r [REQUIREMENTS].txt
+```
+make sure you change "[REQUIREMENTS].txt" to the requirements file, "requirements.txt" or "requirements_recommended.txt".
+
 ***
 
 Once all of the above is done, you would already have I4.0 installed on your computer.
