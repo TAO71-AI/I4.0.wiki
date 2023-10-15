@@ -103,7 +103,7 @@ Or
 ```sh
 pip3 install --break-system-packages -r [REQUIREMENTS].txt
 ```
-make sure you change "[REQUIREMENTS].txt" to the requirements file, "requirements.txt" or "requirements_recommended.txt".
+Make sure you change "[REQUIREMENTS].txt" to the requirements file, "requirements.txt" or "requirements_recommended.txt".
 
 ***
 
