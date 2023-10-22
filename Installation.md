@@ -54,12 +54,12 @@ Once this command is executed, Git should be installed on your system.
 ## Windows
 To install I4.0 python requirements on Windows, run the following command in a Powershell:
 ```sh
-py -m pip install -r requirements.txt
+py -m pip install --upgrade -r requirements.txt
 ```
 Before running the command, make sure you are in the "LibI4/PythonManager/" directory and you have pip installed.
 These are only the mandatory requirements. If you want, you can install the optional requirements by running the following command:
 ```sh
-py -m pip install -r requirements_recommended.txt
+py -m pip install --upgrade -r requirements_recommended.txt
 ```
 
 ### Error: no module pip found
@@ -72,20 +72,20 @@ Make sure you have Python installed.
 ## Mac OS
 To install the requirements in Mac OS, open a terminal and run the following command:
 ```sh
-pip install -r requirements.txt
+pip install --upgrade -r requirements.txt
 ```
 If the command "pip" doesn't exists, try:
 ```sh
-pip3 install -r requirements.txt
+pip3 install --upgrade -r requirements.txt
 ```
 Before running the command, make sure you are in the "LibI4/PythonManager/" directory and you have pip installed.
 These are only the mandatory requirements. If you want, you can install the optional requirements by running the following command:
 ```sh
-pip install -r requirements_recommended.txt
+pip install --upgrade -r requirements_recommended.txt
 ```
 Or
 ```sh
-pip3 install -r requirements_recommended.txt
+pip3 install --upgrade -r requirements_recommended.txt
 ```
 
 ### Error: pip is not installed
@@ -97,11 +97,11 @@ The process to install the dependencies on Linux is the same as on Mac OS.
 ### Error: externally-managed-environment
 If you have this error, try installing with the "--break-system-packages" option.
 ```sh
-pip install --break-system-packages -r [REQUIREMENTS].txt
+pip install --upgrade --break-system-packages -r [REQUIREMENTS].txt
 ```
 Or
 ```sh
-pip3 install --break-system-packages -r [REQUIREMENTS].txt
+pip3 install --upgrade --break-system-packages -r [REQUIREMENTS].txt
 ```
 Make sure you change "[REQUIREMENTS].txt" to the requirements file, "requirements.txt" or "requirements_recommended.txt".
 
