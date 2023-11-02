@@ -32,8 +32,8 @@ If you do not change the default configuration, the following models should be l
 · Text classifier -> "nlptown/bert-base-multilingual-uncased-sentiment".
 ```
 
-If you are going to run at I4.0 with these settings, make sure you have at least 12GB or 16GB of RAM, otherwise your computer may freeze and you will have to restart it.
-If you have less than 12GB or 16GB of RAM but have the minimum needed for I4.0 (4GB or 8GB of RAM) or more, you will probably need to change the settings. To do this, first open the file called "config.tcfg" with notepad or any other program to edit text.
+If you are going to run I4.0 with these settings, make sure you have at least 8GB or 12GB of RAM, otherwise your computer may freeze and you will have to restart it.
+If you have less than 8GB or 12GB of RAM but have the minimum needed for I4.0 (4GB of RAM) or more, you will probably need to change the settings. To do this, first open the file called "config.tcfg" with notepad or any other program to edit text.
 
 ## Changing GPT4All model
 Once you do that, you will be able to change the I4.0 settings. To adapt the I4.0 configuration to 4GB or 8GB of RAM, you only need to change one line.
